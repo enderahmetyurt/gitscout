@@ -129,9 +129,9 @@ The 100 highest-rated developers on Gitscout, refreshed every day from [the lead
 | 95 | <img src="https://avatars.githubusercontent.com/u/1062408?u=73aee4c97c7888348e6534a272cda843e0866291&v=4&s=40" width="20" height="20" alt="" /> [marvinhagemeister](https://gitscout.io/u/marvinhagemeister) | 🇩🇪 | **88** | Gold | Frontend | 94 | 79 | 77 | 97 | 90 | 90 |
 | 96 | <img src="https://avatars.githubusercontent.com/u/1688848?u=688d1eb82281c1e83c02d231793cbd2e8423ddb7&v=4&s=40" width="20" height="20" alt="" /> [onuralpszr](https://gitscout.io/u/onuralpszr) | 🇹🇷 | **88** | Gold | Backend | 95 | 84 | 73 | 91 | 99 | 86 |
 | 97 | <img src="https://avatars.githubusercontent.com/u/2492783?u=2c6d92f8faacd53cdf2d5d135a6f7210bedf0a84&v=4&s=40" width="20" height="20" alt="" /> [JanDeDobbeleer](https://gitscout.io/u/JanDeDobbeleer) | 🇧🇪 | **88** | Gold | Backend | 88 | 88 | 82 | 91 | 87 | 89 |
-| 98 | <img src="https://avatars.githubusercontent.com/u/176013?u=1d436e62dc32dbbf1bfefb4d658cd67553154c42&v=4&s=40" width="20" height="20" alt="" /> [wesbos](https://gitscout.io/u/wesbos) | 🇨🇦 | **88** | Gold | Frontend | 86 | 93 | 89 | 84 | 80 | 92 |
-| 99 | <img src="https://avatars.githubusercontent.com/u/990485?u=72119b84ca4a45eb9302cff5c3a65e935868d046&v=4&s=40" width="20" height="20" alt="" /> [sdogruyol](https://gitscout.io/u/sdogruyol) | 🇹🇷 | **88** | Gold | Full Stack | 96 | 83 | 75 | 86 | 99 | 91 |
-| 100 | <img src="https://avatars.githubusercontent.com/u/398893?u=06bdf08d3ce2e81c8f5778aa7c3a47068e97c475&v=4&s=40" width="20" height="20" alt="" /> [zenorocha](https://gitscout.io/u/zenorocha) | 🇧🇷 | **88** | Gold | Frontend | 84 | 90 | 85 | 88 | 84 | 95 |
+| 98 | <img src="https://avatars.githubusercontent.com/u/159209?u=7484858b12e4c4a7fe1351d1f0b406076805deb2&v=4&s=40" width="20" height="20" alt="" /> [ahmetb](https://gitscout.io/u/ahmetb) | 🇺🇸 | **88** | Gold | Backend | 84 | 89 | 84 | 92 | 83 | 92 |
+| 99 | <img src="https://avatars.githubusercontent.com/u/176013?u=1d436e62dc32dbbf1bfefb4d658cd67553154c42&v=4&s=40" width="20" height="20" alt="" /> [wesbos](https://gitscout.io/u/wesbos) | 🇨🇦 | **88** | Gold | Frontend | 86 | 93 | 89 | 84 | 80 | 92 |
+| 100 | <img src="https://avatars.githubusercontent.com/u/990485?u=72119b84ca4a45eb9302cff5c3a65e935868d046&v=4&s=40" width="20" height="20" alt="" /> [sdogruyol](https://gitscout.io/u/sdogruyol) | 🇹🇷 | **88** | Gold | Full Stack | 96 | 83 | 75 | 86 | 99 | 91 |
 
 </details>
 
